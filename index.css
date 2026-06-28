@@ -1,0 +1,269 @@
+body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    background-color: #ffffff;
+}
+
+.container {
+    width: 75% !important;
+    margin: auto;
+}
+
+.Technology {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    text-align: center;
+}
+
+.tech-badge {
+    display: inline-flex;
+    align-items: center;
+    background-color: #FFF2EB;
+    color: #C65D21;
+    padding: 8px 16px;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 30px;
+}
+
+.headline {
+    font-weight: 800;
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.text-brown {
+    color: #61301D;
+}
+
+.text-orange {
+    color: #C65D21;
+}
+
+.description {
+    font-size: 18px;
+    color: #5C616D;
+    margin-bottom: 40px;
+}
+
+.nav-tabs, 
+#techTab {
+    border: none;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+.nav-tabs .nav-link, 
+#techTab .nav-link {
+    background: transparent;
+    border: none;
+    color: #5C616D;
+    font-weight: 600;
+    padding: 10px 20px;
+}
+
+.nav-tabs .nav-link.active, 
+#techTab .nav-link.active {
+    color: #C65D21;
+    border-bottom: 2px solid #C65D21;
+    background: transparent;
+}
+
+.nav-tabs .nav-link:hover {
+    border-bottom: 2px solid #C65D21 !important;
+    color: #C65D21 !important;
+}
+
+.card {
+    border: none !important;
+    border-radius: 24px !important;
+    padding: 24px;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    height: 100%;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.208);
+}
+
+.card-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: #61301D;
+    margin-top: 20px;
+    margin-bottom: 12px;
+}
+
+.card-text {
+    font-size: 15px;
+    color: #5C616D;
+    line-height: 1.6;
+    margin-bottom: 24px;
+}
+
+.icon-wrapper {
+    width: 60px;
+    height: 60px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+}
+
+.badges-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.badge-tech {
+    font-size: 12px;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 6px;
+}
+
+.carousel-inner, 
+.carousel-item {
+    margin-top: 30px !important;
+}
+
+.card-react { background-color: #EBF3FF !important; }
+.icon-react { background-color: #2B7FFF; color: #FFFFFF; }
+.badge-tech.badge-react { background-color: #D2E5FF; color: #1E40AF; }
+
+.card-next { background-color: #F8F9FA !important; }
+.icon-next { background-color: #000000; color: #FFFFFF; }
+.icon-next .next-text { font-size: 15px; font-weight: 800; font-family: sans-serif; }
+.badge-tech.badge-next { background-color: #E5E7EB; color: #374151; }
+
+.card-vue { background-color: #EEFBF4 !important; }
+.icon-vue { background-color: #00C950; color: #FFFFFF; }
+.badge-tech.badge-vue { background-color: #D1FAE5; color: #065F46; }
+
+.card-angular { background-color: #FFF7ED !important; }
+.icon-angular { background-color: #FF6900; color: #FFFFFF; }
+.badge-tech.badge-angular { background-color: #FFEDD5; color: #9A3412; }
+
+.card-tailwind { background-color: #E6FBFD !important; }
+.icon-tailwind { background-color: #00B8DB; color: #FFFFFF; }
+.badge-tech.badge-tailwind { background-color: #CCF8FE; color: #0369A1; }
+
+.card-vite { background-color: #FAF5FF !important; }
+.icon-vite { background-color: #AD46FF; color: #FFFFFF; }
+.badge-tech.badge-vite { background-color: #F3E8FF; color: #6B21A8; }
+
+.card-node { background-color: #EEFBF4 !important; }
+.icon-node { background-color: #00A63E; color: #FFFFFF; }
+.badge-tech.badge-node { background-color: #D1FAE5; color: #065F46; }
+
+.card-python { background-color: #EBF3FF !important; }
+.icon-python { background-color: #155DFC; color: #FFFFFF; }
+.badge-tech.badge-python { background-color: #D2E5FF; color: #1E40AF; }
+
+.card-golang { background-color: #FFF0F0 !important; }
+.icon-golang { background-color: #E7000B; color: #FFFFFF; }
+.icon-golang .next-text { font-size: 14px; font-weight: 800; font-family: sans-serif; }
+.badge-tech.badge-golang { background-color: #FFE2E2; color: #991B1B; }
+
+.card-java { background-color: #FAF5FF !important; }
+.icon-java { background-color: #9810FA; color: #FFFFFF; }
+.badge-tech.badge-java { background-color: #F3E8FF; color: #6B21A8; }
+
+.card-net { background-color: #EEF2FF !important; }
+.icon-net { background-color: #4F39F6; color: #FFFFFF; }
+.icon-net .next-text { font-weight: 700; font-family: sans-serif; }
+.badge-tech.badge-net { background-color: #E0E7FF; color: #3730A3; }
+
+.card-ruby { background-color: #E6FBFD !important; }
+.icon-ruby { background-color: #009689; color: #FFFFFF; }
+.badge-tech.badge-ruby { background-color: #75d7e4; color: #0369A1; }
+
+.card-react-native { background-color: #EBF3FF !important; }
+.icon-react-native { background-color: #2B7FFF; color: #FFFFFF; }
+.badge-tech.badge-react-native { background-color: #D2E5FF; color: #1E40AF; }
+
+.card-flutter { background-color: #E6FBFD !important; }
+.icon-flutter { background-color: #00B8DB; color: #FFFFFF; }
+.badge-tech.badge-flutter { background-color: #CCF8FE; color: #0369A1; }
+
+.card-ios { background-color: #F8F9FA !important; }
+.icon-ios { background-color: #364153; color: #FFFFFF; }
+.badge-tech.badge-ios { background-color: #E5E7EB; color: #374151; }
+
+.card-android { background-color: #EEFBF4 !important; }
+.icon-android { background-color: #00A63E; color: #FFFFFF; }
+.badge-tech.badge-android { background-color: #D1FAE5; color: #065F46; }
+
+.card-xamarin { background-color: #FAF5FF !important; }
+.icon-xamarin { background-color: #9810FA; color: #FFFFFF; }
+.badge-tech.badge-xamarin { background-color: #F3E8FF; color: #6B21A8; }
+
+.card-pwa { background-color: #FFF7ED !important; }
+.icon-pwa { background-color: #F54900; color: #FFFFFF; }
+.badge-tech.badge-pwa { background-color: #FFEDD5; color: #9A3412; }
+
+.card-aws { background-color: #FFF7ED !important; }
+.icon-aws { background-color: #FF6900; color: #FFFFFF; }
+.badge-tech.badge-aws { background-color: #FFEDD5; color: #9A3412; }
+
+.card-azure { background-color: #EBF3FF !important; }
+.icon-azure { background-color: #2B7FFF; color: #FFFFFF; }
+.badge-tech.badge-azure { background-color: #D2E5FF; color: #1E40AF; }
+
+.card-gcp { background-color: #FFF0F0 !important; }
+.icon-gcp { background-color: #FB2C36; color: #FFFFFF; }
+.badge-tech.badge-gcp { background-color: #FFE2E2; color: #991B1B; }
+
+.card-docker { background-color: #EBF3FF !important; }
+.icon-docker { background-color: #2B7FFF; color: #FFFFFF; }
+.badge-tech.badge-docker { background-color: #D2E5FF; color: #1E40AF; }
+
+.card-k8s { background-color: #FAF5FF !important; }
+.icon-k8s { background-color: #9810FA; color: #FFFFFF; font-weight: bold; }
+.badge-tech.badge-k8s { background-color: #F3E8FF; color: #6B21A8; }
+
+.card-cicd { background-color: #F8F9FA !important; }
+.icon-cicd { background-color: #364153; color: #FFFFFF; }
+.badge-tech.badge-cicd { background-color: #E5E7EB; color: #374151; }
+
+.card-postgres { background-color: #EBF3FF !important; }
+.icon-postgres { background-color: #1447E6; color: #FFFFFF; }
+.badge-tech.badge-postgres { background-color: #D2E5FF; color: #1E40AF; }
+
+.card-mongo { background-color: #EEFBF4 !important; }
+.icon-mongo { background-color: #008236; color: #FFFFFF; font-weight: bold; }
+.badge-tech.badge-mongo { background-color: #D1FAE5; color: #065F46; }
+
+.card-redis { background-color: #FFF0F0 !important; }
+.icon-redis { background-color:#C10007; color: #FFFFFF; }
+.badge-tech.badge-redis { background-color: #FFE2E2; color: #991B1B; }
+
+.card-mysql { background-color: #FEFCE8 !important; }
+.icon-mysql { background-color: #D08700; color: #FFFFFF; }
+.badge-tech.badge-mysql { background-color: #FEF9C3; color: #854D0E; }
+
+.card-elastic { background-color: #FAF5FF !important; }
+.icon-elastic { background-color: #9810FA; color: #FFFFFF; }
+.badge-tech.badge-elastic { background-color: #F3E8FF; color: #6B21A8; }
+
+.card-graphql { background-color: #EEF2FF !important; }
+.icon-graphql { background-color: #4F39F6; color: #FFFFFF; }
+.badge-tech.badge-graphql { background-color: #E0E7FF; color: #3730A3; }
+
+@media (max-width: 768px){
+    .container{
+        width: 95% !important;
+    }
+    h2{
+        font-size: 25px !important;
+        width: 100% !important;
+    }
+
+    p{
+        font-size: 18px !important;
+    }
+}
+
